@@ -1,64 +1,41 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+- **Sichuan University** — M.S. in Artificial Intelligence, College of Electronics and Information Engineering (current).
+- **Chengdu University of Technology** — Undergraduate in Digital Media Technology, College of Computer Science and Cyber Security; major rank: **2/204**.
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Research
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Multimodal large language models; image aesthetic assessment; reinforcement learning; time series forecasting; personalized recommendation.
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+[Publications and preprints]({{ '/publications/' | relative_url }})
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Industry Experience
+
+- OPPO — Multimodal LLM Intern, Aug–Nov 2025
+- Hikvision — Multimodal LLM Intern, Jun–Aug 2025
+- SeaArt.ai — Search & Recommendation Intern, Dec 2024–Apr 2025
+- Changhong AI Research (CHAIR) — Speech Algorithm Intern, May–Aug 2024
+
+[Details]({{ '/experience/' | relative_url }})
+
+## Academic Service
+
+Reviewer for ICML and NeurIPS.
+
+## Awards & Qualifications
+
+- National Scholarship (Graduate and Undergraduate)
+- Second-Class Graduate Scholarship, Sichuan University
+- College English Test: CET-4 and CET-6
+
+[Honors, certificates and patents]({{ '/honors/' | relative_url }})
+
