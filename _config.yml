@@ -29,9 +29,9 @@ author:
   avatar           : "profile.webp"
   name             : "Zhaowang Wu"
   pronouns         : # example: "she/her"  
-  bio              : "M.S. Student in Artificial Intelligence · Multimodal Learning & Time Series Forecasting"
+  bio              : "M.S. Student in Artificial Intelligence at Sichuan University"
   location         : "Chengdu, China"
-  employer         : "Sichuan University"
+  employer         :
   uri              : # URL
   email            : "wuzhaowang@stu.scu.edu.cn"
 

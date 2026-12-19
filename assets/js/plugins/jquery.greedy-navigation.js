@@ -74,8 +74,13 @@ function updateNav() {
 $(window).on('resize', function () {
   updateNav();
 });
-screen.orientation.addEventListener("change", function () {
+screen.orientation?.addEventListener("change", function () {
   updateNav();
+});
+
+$hlinks.on('click', 'a', function () {
+  $hlinks.addClass('hidden');
+  $btn.removeClass('close');
 });
 
 $btn.on('click', function () {
