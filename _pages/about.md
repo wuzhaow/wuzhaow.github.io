@@ -24,7 +24,9 @@ redirect_from:
 #about-me { scroll-margin-top: 96px; }
 .internship .period { display:inline-block; width:14em; font-variant-numeric:tabular-nums; }
 .internship .company { display:inline-flex; align-items:center; gap:.5em; vertical-align:middle; }
-.internship .company img { width:3em; height:1.6em; object-fit:contain; }
+.internship .company img { width:6.4rem; height:2rem; object-fit:contain; flex:none; }
+.internship .company .seaart-logo { background:#161921; border-radius:4px; padding:.28rem .48rem; }
+.internship .company .changhong-logo { object-fit:contain; object-position:left; }
 .internship .role { display:block; margin:.25em 0 0 15.25em; }
 @media (max-width: 760px) {
   .internship .period { display:inline; }
@@ -42,7 +44,11 @@ redirect_from:
 #honors-and-awards::before { content: "🏆"; }
 #service::before { content: "🤝"; }
 /* Use the full main column on the single-page profile. */
-#main, .masthead__inner-wrap { max-width: 1800px; }
+#main, .masthead__inner-wrap {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
 #main { margin-top: 1em; }
 @media (min-width: 925px) {
   #main .page { padding-right: 0; }
@@ -92,7 +98,7 @@ I am an M.S. student in Artificial Intelligence at the College of Electronics an
 
 My research interests include **Time Series Forecasting**, **Multimodal Large Language Models (MLLMs)**, **Image Aesthetic Assessment (IAA)**, and **Recommender Systems**.
 
-**I am applying for Ph.D. positions for Fall 2028 and am currently available for research assistant (RA) positions.** [Please feel free to reach out and connect!](mailto:wuzhaowang@stu.scu.edu.cn)
+**I am applying for Ph.D. positions for Fall 2028 and am currently available for research assistant (RA) positions.** <span style="color: #c00;">Please feel free to reach out and connect!</span> <span style="overflow-wrap: anywhere;">wuzhaowang@stu.scu.edu.cn</span>
 
 ## News
 
@@ -181,7 +187,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 <details class="internship">
 <summary>
   <span class="period">Aug–Nov 2025</span>
-  <strong class="company"><img src="{{ '/images/companies/oppo.svg' | relative_url }}" alt="" loading="lazy" referrerpolicy="no-referrer" />OPPO</strong>
+  <strong class="company"><img src="{{ '/images/companies/oppo.svg' | relative_url }}" alt="" loading="lazy" />OPPO</strong>
   <span class="role">Multimodal LLM Intern · Visual Understanding Group</span>
 </summary>
 <ol>
@@ -193,7 +199,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 <details class="internship">
 <summary>
   <span class="period">Jun–Aug 2025</span>
-  <strong class="company"><img src="{{ '/images/companies/hikvision.svg' | relative_url }}" alt="" loading="lazy" referrerpolicy="no-referrer" />Hikvision</strong>
+  <strong class="company"><img src="{{ '/images/companies/hikvision.svg' | relative_url }}" alt="" loading="lazy" />Hikvision</strong>
   <span class="role">Multimodal LLM Intern · Vertical Application Group</span>
 </summary>
 <ol>
@@ -208,7 +214,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 <details class="internship">
 <summary>
   <span class="period">Dec 2, 2024–Apr 30, 2025</span>
-  <strong class="company"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/13/24/d513244f-4765-f115-81de-ac717811ae6e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/0x0ss-85.png" alt="" loading="lazy" referrerpolicy="no-referrer" />SeaArt.ai</strong>
+  <strong class="company"><img class="seaart-logo" src="{{ '/images/companies/seaart.png' | relative_url }}" alt="" loading="lazy" />SeaArt.ai</strong>
   <span class="role">Search &amp; Recommendation Intern</span>
 </summary>
 <ol>
@@ -230,7 +236,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 <details class="internship">
 <summary>
   <span class="period">May–Aug 2024</span>
-  <strong class="company"><img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Changhonglogo.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" />Changhong AI Research (CHAIR)</strong>
+  <strong class="company"><img class="changhong-logo" src="{{ '/images/companies/changhong.png' | relative_url }}" alt="" loading="lazy" />Changhong AI Research (CHAIR)</strong>
   <span class="role">Large Speech Model Intern (TTS)</span>
 </summary>
 <ol>
@@ -246,11 +252,11 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 
 - **2026.10** — National Scholarship (Graduate)
 - **2026.09** — Second-Class Graduate Scholarship, Sichuan University
+- **2024.12** — Outstanding Student Scholarship, Chengdu University of Technology
 - **2024.10** — National Scholarship (Undergraduate)
 - **2024.07–08** — Second Prize, China Collegiate Computer Design Competition (National) <a href="{{ '/files/certificates/computer-design-national-2024.png' | relative_url }}" target="_blank" rel="noopener noreferrer">[PNG]</a>
+- **2023.12** — Outstanding Student Scholarship, Chengdu University of Technology <a href="{{ '/files/certificates/outstanding-student-2023.png' | relative_url }}" target="_blank" rel="noopener noreferrer">[PNG]</a>
 - **2023.12** — Third Prize, 18th Challenge Cup National College Student Extracurricular Academic and Technological Works Competition <a href="{{ '/files/certificates/challenge-cup-national-2023.png' | relative_url }}" target="_blank" rel="noopener noreferrer">[PNG]</a>
-- **2023.08** — Second Prize, China Computer Games Tournament, Hex <a href="{{ '/files/certificates/computer-games-hex-2023.png' | relative_url }}" target="_blank" rel="noopener noreferrer">[PNG]</a>
-- **2023.08** — Third Prize, China Computer Games Tournament, NoGo <a href="{{ '/files/certificates/computer-games-go-2023.png' | relative_url }}" target="_blank" rel="noopener noreferrer">[PNG]</a>
 
 ## Service
 
