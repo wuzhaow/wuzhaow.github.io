@@ -1,12 +1,17 @@
 main:
-  - title: "Home"
-    url: /
+  - title: "About"
+    url: /#about-me
+  - title: "News"
+    url: /#news
+  - title: "Education"
+    url: /#education
   - title: "Publications"
-    url: /publications/
+    url: /#publications
   - title: "Experience"
-    url: /experience/
-  - title: "Honors & Awards"
-    url: /honors/
+    url: /#industry-experience
+  - title: "Honors"
+    url: /#honors-and-awards
+  - title: "Service"
+    url: /#academic-service
   - title: "CV"
     url: /cv/
-
