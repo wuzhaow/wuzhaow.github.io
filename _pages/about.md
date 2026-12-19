@@ -25,6 +25,7 @@ redirect_from:
 .internship .period { display:inline-block; width:14em; font-variant-numeric:tabular-nums; }
 .internship .company { display:inline-flex; align-items:center; gap:.5em; vertical-align:middle; }
 .internship .company img { width:6.4rem; height:2rem; object-fit:contain; flex:none; }
+.internship .company .hikvision-logo { width:8.5rem; max-width:42vw; }
 .internship .company .seaart-logo { background:#161921; border-radius:4px; padding:.28rem .48rem; }
 .internship .company .changhong-logo { object-fit:contain; object-position:left; }
 .internship .role { display:block; margin:.25em 0 0 15.25em; }
@@ -75,6 +76,7 @@ redirect_from:
   background: white;
   box-shadow: 3px 3px 6px #888;
 }
+.paper-visual.patent { width: min(100%, 215px); justify-self: center; }
 .paper-tag {
   position: absolute;
   top: -.65em;
@@ -98,7 +100,8 @@ I am an M.S. student in Artificial Intelligence at the College of Electronics an
 
 My research interests include **Time Series Forecasting**, **Multimodal Large Language Models (MLLMs)**, **Image Aesthetic Assessment (IAA)**, and **Recommender Systems**.
 
-**I am applying for Ph.D. positions for Fall 2028 and am currently available for research assistant (RA) positions.** <span style="color: #c00;">Please feel free to reach out and connect!</span> <span style="overflow-wrap: anywhere;">wuzhaowang@stu.scu.edu.cn</span>
+**I am applying for Ph.D. positions for Fall 2028 and am currently available for research assistant (RA) positions.**<br />
+<span style="color: #c00;">Please feel free to reach out and connect!</span> <a href="mailto:wuzhaowang@stu.scu.edu.cn" style="overflow-wrap: anywhere;">wuzhaowang@stu.scu.edu.cn</a>
 
 ## News
 
@@ -107,13 +110,12 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 - **2026.07** — [TimeSeed](https://proceedings.mlr.press/v306/wu26l.html) was published in [ICML 2026](https://proceedings.mlr.press/v306/wu26l.html).
 - **2025.12** — [CTNet](https://doi.org/10.1016/j.jhydrol.2025.134125) was published in [Journal of Hydrology](https://doi.org/10.1016/j.jhydrol.2025.134125).
 - **2024.08** — [GRATB](https://doi.org/10.1109/ACCESS.2024.3447747) was published in [IEEE Access](https://doi.org/10.1109/ACCESS.2024.3447747).
+- **2024.05** — Our invention patent [Personalized Recommendation Method Based on Deep Learning and User Review Content]({{ '/files/CN117851688B-full.pdf' | relative_url }}) was granted in China (CN 117851688 B).
 
 ## Education
 
-- **2025–Present** — College of Electronics and Information Engineering, [Sichuan University](https://en.scu.edu.cn/)<br />
-  M.S. in Artificial Intelligence
-- **2021–2025** — College of Computer Science and Cybersecurity, [Chengdu University of Technology](https://www.cdut.edu.cn/en/index.htm)<br />
-  B.S. in Digital Media Technology · Rank 2/204
+- **2025.09–Present** — College of Electronics and Information Engineering, Sichuan University
+- **2021.09–2025.06** — College of Computer Science and Cybersecurity, Chengdu University of Technology
 
 ## Publications
 
@@ -182,6 +184,24 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
   </div>
 </div>
 
+<div class="paper-card">
+  <a class="paper-visual patent" href="{{ '/files/CN117851688B-full.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the complete patent (PDF)">
+    <img src="{{ '/images/publications/CN117851688B.png' | relative_url }}" alt="First page of Chinese invention patent CN 117851688 B" width="1131" height="1600" loading="lazy" />
+    <span class="paper-tag">Patent 2024</span>
+  </a>
+  <div class="paper-info">
+    <h3 class="paper-name"><a href="{{ '/files/CN117851688B-full.pdf' | relative_url }}">Personalized Recommendation Method Based on Deep Learning and User Review Content</a></h3>
+    <div>Quan Wen, <strong>Zhaowang Wu</strong>, Yujian Huang, Zhimin Wang, Heyang Feng, Kaixin Deng, Fan Yang, Ting Hou, Rui Miao, Mengfan Yu</div>
+    <div>Chinese Invention Patent · CN 117851688 B · Granted May 3, 2024</div>
+    <div>Chengdu University of Technology</div>
+    <div>
+      <a href="{{ '/files/CN117851688B-full.pdf' | relative_url }}">Full text (PDF)</a> ·
+      <a href="{{ '/files/CN117851688B.pdf' | relative_url }}">Certificate (PDF)</a> ·
+      <a href="{{ '/files/CN117851688B-full.pdf' | relative_url }}#page=12">Figures 1–2</a>
+    </div>
+  </div>
+</div>
+
 ## Industry Experience
 
 <details class="internship">
@@ -199,7 +219,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 <details class="internship">
 <summary>
   <span class="period">Jun–Aug 2025</span>
-  <strong class="company"><img src="{{ '/images/companies/hikvision.svg' | relative_url }}" alt="" loading="lazy" />Hikvision</strong>
+  <strong class="company"><img class="hikvision-logo" src="{{ '/images/companies/hikvision.svg' | relative_url }}?v=full" alt="" loading="lazy" />Hikvision</strong>
   <span class="role">Multimodal LLM Intern · Vertical Application Group</span>
 </summary>
 <ol>
