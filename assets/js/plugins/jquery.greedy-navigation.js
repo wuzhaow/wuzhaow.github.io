@@ -58,15 +58,25 @@ function updateNav() {
   // Keep counter updated
   $btn.attr("count", breaks.length);
 
-  // update masthead height and the body/sidebar top padding
   var mastheadHeight = $('.masthead').height();
   $('body').css('padding-top', mastheadHeight + 'px');
-  if ($(".author__urls-wrapper button").is(":visible")) {
-    $(".sidebar").css("padding-top", "");
-  } else {
-    $(".sidebar").css("padding-top", mastheadHeight + "px");
-  }
+  document.documentElement.style.setProperty('--masthead-height', mastheadHeight + 'px');
+  fitSidebar();
+}
 
+// A tall profile scrolls with the document so its bottom links stay reachable.
+var profileSidebar = document.querySelector('.sidebar.sticky');
+function fitSidebar() {
+  if (!profileSidebar) return;
+  var style = getComputedStyle(profileSidebar);
+  var top = parseFloat(style.top) || 0;
+  var bottom = parseFloat(style.marginBottom) || 0;
+  var height = profileSidebar.getBoundingClientRect().height;
+  profileSidebar.classList.toggle('sidebar--tall', top + height + bottom > window.innerHeight);
+}
+
+if (profileSidebar && window.ResizeObserver) {
+  new ResizeObserver(fitSidebar).observe(profileSidebar);
 }
 
 // Window listeners
