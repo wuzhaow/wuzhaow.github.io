@@ -23,6 +23,33 @@ redirect_from:
 .page__content details.internship ol { padding: 0 1rem .8rem 2.6rem; margin: 0; }
 .page__content details.internship li { margin: .6rem 0; }
 @media (prefers-color-scheme: dark) { .page__content .research-item > strong { color: inherit; } }
+
+.masthead { position: sticky !important; top: 0; z-index: 1000; }
+#site-nav .scroll-active a { color: #2475a5 !important; font-weight: 650; box-shadow: inset 0 -2px #2475a5; }
+#site-nav .scroll-active { background: rgba(39,96,139,.065); border-radius: 4px; }
+.page__content h2 { display: flex; align-items: center; gap: .45em; }
+.page__content h2::before { display: inline-block; flex: 0 0 auto; width: 1.22em; font-size: .89em; text-align: center; }
+#about-me::before { content: "👤"; }
+#news::before { content: "📰"; }
+#education::before { content: "🎓"; }
+#publications::before { content: "📄"; }
+#industry-experience::before { content: "💼"; }
+#honors-and-awards::before { content: "🏆"; }
+#academic-service::before { content: "🤝"; }
+.page__content .paper-card { display:grid; grid-template-columns: 205px minmax(0,1fr); gap: 1.1rem; align-items:center; margin:0; padding:1.15rem 0; border-bottom:1px solid rgba(110,125,145,.23); }
+.paper-visual { display:block; text-decoration:none!important; }
+.paper-visual img { display:block; width:100%; aspect-ratio: 1.8; object-fit:contain; background:#fff; border:1px solid #d8e2e9; padding:4px; border-radius:5px; }
+.paper-visual small { font-size:.65em; display:block; text-align:center; opacity:.8; margin-top:.2em; }
+.paper-name { display:block; font-size:1.02em; font-weight:650; color:inherit; line-height:1.4; margin-bottom:.3em; }
+.paper-authors { font-size:.88em; line-height:1.5; display:block; }
+.paper-meta { font-size:.86em; margin-top:.3em; display:flex; gap:.45em; align-items:center; flex-wrap:wrap; }
+.paper-tag { color:#24587c; background:#e6f0f7; padding:.2em .5em; border-radius:3px; font-weight:650; }
+.paper-card p { margin:.5em 0 0!important; font-size:.85em; line-height:1.5; }
+.paper-schematic { border:1px solid #d8e2e9; border-radius:5px; background:#f8fbfd; color:#234859; display:flex; flex-direction:column; gap:.27em; justify-content:center; padding:.5em; min-height:112px; font:600 10px/1.35 Arial,sans-serif; text-align:center; }
+.paper-schematic .flow-node { background:#e0edf6; border:1px solid #b6cce0; border-radius:3px; padding:.3em .3em; }
+.paper-schematic .flow-node:last-child { background:#d9eee7; border-color:#a8d6c4; }
+.paper-schematic .arrow { font-size:11px; line-height:1; }
+@media(max-width:650px){.page__content .paper-card{grid-template-columns:1fr;gap:.55rem}.paper-visual{max-width:280px}.paper-visual img{width:100%}}
 </style>
 
 ## About Me
@@ -50,12 +77,30 @@ Feel free to contact me at [wuzhaowang@stu.scu.edu.cn](mailto:wuzhaowang@stu.scu
 
 ## Publications
 
-<div class="research-item"><strong>ARM: Aligning Rewards with Metrics for Image Aesthetic Assessment</strong><br><span><strong>Zhaowang Wu</strong> (first author)</span><br><em>arXiv preprint, 2026</em> &nbsp; <a href="https://arxiv.org/abs/2612.01149">[arXiv]</a><p style="margin:.5em 0 0;">Counterfactual Correlation Policy Optimization aligns reinforcement-learning rewards with PLCC and SRCC for image aesthetic assessment.</p></div>
-<div class="research-item"><strong>TimeSeed: Effective Time Series Forecasting with Sparse Endogenous Variables</strong><br><span><strong>Zhaowang Wu</strong> (first author)</span><br><em>ICML 2026 (CCF A)</em> &nbsp; <a href="https://proceedings.mlr.press/v306/wu26l.html">[Paper]</a><p style="margin:.5em 0 0;">Time-frequency aggregation and adaptive multi-scale reconstruction enable forecasting from extremely sparse endogenous observations.</p></div>
-<div class="research-item"><strong>Less is More: Challenging the Necessity of Full Endogenous History Context in Time Series Forecasting</strong><br><span><strong>Zhaowang Wu</strong> (first author)</span><br><em>Knowledge-Based Systems, 2026</em> &nbsp; <a href="https://doi.org/10.1016/j.knosys.2026.116880">[Paper]</a><p style="margin:.5em 0 0;">Examines whether reliable forecasts can be made with minimal endogenous history and complete exogenous variables.</p></div>
-<div class="research-item"><strong>CTNet: A Hybrid Capsule-Transformer Network for Daily Runoff Forecasting</strong><br><span><strong>Zhaowang Wu</strong> (first author)</span><br><em>Journal of Hydrology, 2025</em> &nbsp; <a href="https://doi.org/10.1016/j.jhydrol.2025.134125">[Paper]</a><p style="margin:.5em 0 0;">Combines capsule networks and Transformers to model local patterns and global dependencies in daily runoff.</p></div>
-<div class="research-item"><strong>An Innovative Personalized Recommendation Approach Based on Deep Learning and User Review Content</strong><br><span><strong>Zhaowang Wu</strong> (first author)</span><br><em>IEEE Access, 2024</em> &nbsp; <a href="https://doi.org/10.1109/ACCESS.2024.3447747">[Paper]</a><p style="margin:.5em 0 0;">Combines sequential modeling, review-content representations and adaptive gated fusion for personalized recommendations.</p></div>
+<div class="paper-card">
+<a class="paper-visual" href="{{ '/images/arm-framework.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/arm-framework.png' | relative_url }}" alt="ARM framework — Figure 2 from the original paper" loading="lazy" /><small>Original figure · CC BY 4.0</small></a>
+<div class="paper-info"><a class="paper-name" href="https://arxiv.org/abs/2612.01149">ARM: Aligning Rewards with Metrics for Image Aesthetic Assessment</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Lin Liao, Boyong Du, Weiwei Duan, Yuxiang Nong, Kaixin Deng, Kang Yin, Yi Zhang, Xiaotong Wu, Lunxi Yuan, Hua Yan</span><div class="paper-meta"><span class="paper-tag">arXiv 2026</span><a href="https://arxiv.org/abs/2612.01149">[Paper]</a></div><p>Counterfactual correlation rewards align training with PLCC and SRCC.</p></div>
+</div>
 
+<div class="paper-card">
+<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Single endogenous observation + exogenous history</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Forecasting model</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Future time series</span></div><small>Method overview (schematic)</small></div>
+<div class="paper-info"><a class="paper-name" href="https://doi.org/10.1016/j.knosys.2026.116880">Less is More: Challenging the Necessity of Full Endogenous History Context in Time Series Forecasting</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Hua Yan</span><div class="paper-meta"><span class="paper-tag">Knowledge-Based Systems 2026</span><a href="https://doi.org/10.1016/j.knosys.2026.116880">[Paper]</a></div><p>Studies forecasting with sparse endogenous history and complete exogenous context.</p></div>
+</div>
+
+<div class="paper-card">
+<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Sparse endogenous + exogenous inputs</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Time–frequency aggregation</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Adaptive multiscale reconstruction</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Forecast</span></div><small>Method overview (schematic)</small></div>
+<div class="paper-info"><a class="paper-name" href="https://proceedings.mlr.press/v306/wu26l.html">TimeSeed: Effective Time Series Forecasting with Sparse Endogenous Variables</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Kaixin Deng, Hua Yan</span><div class="paper-meta"><span class="paper-tag">ICML 2026</span><a href="https://proceedings.mlr.press/v306/wu26l.html">[Paper]</a></div><p>Reconstructs context from sparse endogenous data using exogenous information.</p></div>
+</div>
+
+<div class="paper-card">
+<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Meteorological + runoff inputs</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Cyclic embedding</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Capsule network + Transformer</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Runoff forecast</span></div><small>Method overview (schematic)</small></div>
+<div class="paper-info"><a class="paper-name" href="https://doi.org/10.1016/j.jhydrol.2025.134125">A Hybrid Capsule-Transformer Network for Daily Runoff Forecasting</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Hua Yan</span><div class="paper-meta"><span class="paper-tag">Journal of Hydrology 2025</span><a href="https://doi.org/10.1016/j.jhydrol.2025.134125">[Paper]</a></div><p>Integrates local temporal patterns and long-range dependencies for daily runoff prediction.</p></div>
+</div>
+
+<div class="paper-card">
+<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Behavior sequence + user reviews</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Sequence encoder + review encoder</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Adaptive gated fusion</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Item recommendation</span></div><small>Method overview (schematic)</small></div>
+<div class="paper-info"><a class="paper-name" href="https://doi.org/10.1109/ACCESS.2024.3447747">An Innovative Personalized Recommendation Approach Based on Deep Learning and User Review Content</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Quan Wen, Fan Yang, Kaixin Deng</span><div class="paper-meta"><span class="paper-tag">IEEE Access 2024</span><a href="https://doi.org/10.1109/ACCESS.2024.3447747">[Paper]</a></div><p>Combines interaction sequences and review representations for personalized ranking.</p></div>
+</div>
 
 ## Industry Experience
 
@@ -134,3 +179,40 @@ Feel free to contact me at [wuzhaowang@stu.scu.edu.cn](mailto:wuzhaowang@stu.scu
 - Conference reviewer — **International Conference on Machine Learning (ICML)**
 - Conference reviewer — **Conference on Neural Information Processing Systems (NeurIPS)**
 
+
+<script>
+(function () {
+  function start() {
+    const nav = document.querySelector('#site-nav');
+    const masthead = document.querySelector('.masthead');
+    if (!nav || !masthead) return;
+    const anchors = Array.from(nav.querySelectorAll('a[href*="#"]')).map(a => ({
+      link: a,
+      target: document.getElementById(new URL(a.href, location.href).hash.slice(1))
+    })).filter(x => x.target);
+    if (!anchors.length) return;
+    let pending = false;
+    function update() {
+      pending = false;
+      const offset = masthead.getBoundingClientRect().height + 108;
+      let active = anchors[0];
+      for (const item of anchors) if (item.target.getBoundingClientRect().top <= offset) active = item;
+      if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 6) active = anchors[anchors.length - 1];
+      nav.querySelectorAll('.masthead__menu-item.selected').forEach(li => li.classList.remove('selected'));
+      for (const item of anchors) {
+        const chosen = item === active;
+        item.link.closest('li').classList.toggle('scroll-active', chosen);
+        if (chosen) item.link.setAttribute('aria-current','location');
+        else item.link.removeAttribute('aria-current');
+      }
+    }
+    function schedule() { if (!pending) { pending = true; requestAnimationFrame(update); } }
+    window.addEventListener('scroll', schedule, {passive:true});
+    window.addEventListener('resize', schedule);
+    window.addEventListener('hashchange', schedule);
+    update();
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
