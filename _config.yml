@@ -18,8 +18,8 @@ description              : &description "Zhaowang Wu | M.S. Student in Artificia
 # baseurl                  : "" # the subpath of your site, e.g. "/blog"
 # repository               : "academicpages/academicpages.github.io"
 url: "https://wuzhaow.github.io"
-baseurl: "/zhaowangwu.github.io"
-repository: "wuzhaow/zhaowangwu.github.io"
+baseurl: ""
+repository: "wuzhaow/wuzhaow.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
