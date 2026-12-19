@@ -11,9 +11,6 @@ redirect_from:
 <style>
 .page__content h2 { margin-top: 2.15rem; padding-bottom: .4rem; border-bottom: 1px solid rgba(110, 125, 145, .28); font-size: 1.45em; scroll-margin-top: 96px; }
 .page__content h3 { font-size: 1.06em; margin-top: 1.1rem; }
-.page__content .research-item { margin: 0 0 1rem; padding: .85rem 0 .9rem; border-bottom: 1px solid rgba(110, 125, 145, .2); line-height: 1.55; }
-.page__content .research-item > strong { color: #27608b; }
-.page__content .research-item p { font-size: .95em; }
 .author__avatar img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 32%; }
 .page__content a { text-underline-offset: .16em; }
 .page__content li { margin-bottom: .35em; }
@@ -23,7 +20,6 @@ redirect_from:
 .page__content details.internship summary small { color: inherit; opacity: .8; }
 .page__content details.internship ol { padding: 0 1rem .8rem 2.6rem; margin: 0; }
 .page__content details.internship li { margin: .6rem 0; }
-@media (prefers-color-scheme: dark) { .page__content .research-item > strong { color: inherit; } }
 
 #about-me { scroll-margin-top: 96px; }
 .internship .period { display:inline-block; width:14em; font-variant-numeric:tabular-nums; }
@@ -45,26 +41,54 @@ redirect_from:
 #industry-experience::before { content: "💼"; }
 #honors-and-awards::before { content: "🏆"; }
 #service::before { content: "🤝"; }
-.page__content .paper-card { display:grid; grid-template-columns: 205px minmax(0,1fr); gap: 1.1rem; align-items:center; margin:0; padding:1.15rem 0; border-bottom:1px solid rgba(110,125,145,.23); }
-.paper-visual { display:block; text-decoration:none!important; }
-.paper-visual img { display:block; width:100%; aspect-ratio: 1.8; object-fit:contain; background:#fff; border:1px solid #d8e2e9; padding:4px; border-radius:5px; }
-.paper-visual small { font-size:.65em; display:block; text-align:center; opacity:.8; margin-top:.2em; }
-.paper-name { display:block; font-size:1.02em; font-weight:700; color:inherit; line-height:1.4; margin-bottom:.3em; }
-.paper-authors { font-size:.88em; line-height:1.5; display:block; }
-.paper-meta { font-size:.86em; margin-top:.3em; display:flex; gap:.45em; align-items:center; flex-wrap:wrap; }
-.paper-tag { color:#24587c; background:#e6f0f7; padding:.2em .5em; border-radius:3px; font-weight:700; }
-.paper-card p { margin:.5em 0 0!important; font-size:.85em; line-height:1.5; }
-.paper-schematic { border:1px solid #d8e2e9; border-radius:5px; background:#f8fbfd; color:#234859; display:flex; flex-direction:column; gap:.27em; justify-content:center; padding:.5em; min-height:112px; font-weight:600; font-size:11px; line-height:1.35; text-align:center; }
-.paper-schematic .flow-node { background:#e0edf6; border:1px solid #b6cce0; border-radius:3px; padding:.3em .3em; }
-.paper-schematic .flow-node:last-child { background:#d9eee7; border-color:#a8d6c4; }
-.paper-schematic .arrow { font-size:11px; line-height:1; }
-@media(max-width:650px){.page__content .paper-card{grid-template-columns:1fr;gap:.55rem}.paper-visual{max-width:280px}.paper-visual img{width:100%}}
+/* Use the full main column on the single-page profile. */
+#main, .masthead__inner-wrap { max-width: 1800px; }
+#main { margin-top: 1em; }
+@media (min-width: 925px) {
+  #main .page { padding-right: 0; }
+}
+.sidebar .author__name { font-size: 1.2rem; }
+.sidebar .author__bio, .sidebar .author__urls li { font-size: 1rem; }
+@media (min-width: 768px) {
+  .sidebar .author__name { font-size: 1.4rem; }
+}
+
+.paper-card {
+  display: grid;
+  grid-template-columns: min(40%, 400px) minmax(0, 1fr);
+  gap: 2em;
+  align-items: center;
+  padding: 2em 0;
+  border-bottom: 1px solid #efefef;
+}
+.paper-visual { position: relative; display: block; }
+.paper-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: white;
+  box-shadow: 3px 3px 6px #888;
+}
+.paper-tag {
+  position: absolute;
+  top: -.65em;
+  left: -.5em;
+  padding: .15em 1rem;
+  color: white;
+  background: #00369f;
+  font-size: .8em;
+}
+.paper-info { display: grid; gap: .75em; line-height: 1.5; }
+.paper-info .paper-name { font-size: 1em; line-height: 1.45; margin: 0; }
+@media (max-width: 767px) {
+  .paper-card { grid-template-columns: minmax(0, 1fr); gap: 1.5em; }
+  .paper-visual { width: 100%; max-width: 400px; justify-self: center; }
+  .paper-info { grid-row: 1; }
+}
 </style>
 
-I am an M.S. student in Artificial Intelligence at the College of Electronics and Information Engineering, [Sichuan University](https://en.scu.edu.cn/), advised by [Professor Hua Yan](https://eie.scu.edu.cn/info/1044/13966.htm).
+I am an M.S. student in Artificial Intelligence at the College of Electronics and Information Engineering, [Sichuan University](https://en.scu.edu.cn/), advised by [Professor Hua Yan](https://eie.scu.edu.cn/info/1044/13966.htm). I earned my B.S. in Digital Media Technology from the College of Computer Science and Cybersecurity at [Chengdu University of Technology](https://www.cdut.edu.cn/en/index.htm), ranking **2nd out of 204** students in my major.
 {: #about-me }
-
-I earned my B.S. in Digital Media Technology from the College of Computer Science and Cybersecurity at [Chengdu University of Technology](https://www.cdut.edu.cn/en/index.htm), ranking **2nd out of 204** students in my major.
 
 My research interests include **Time Series Forecasting**, **Multimodal Large Language Models (MLLMs)**, **Image Aesthetic Assessment (IAA)**, and **Recommender Systems**.
 
@@ -72,11 +96,11 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 
 ## News
 
-- **2026.12** — ARM was released as an [arXiv preprint](https://arxiv.org/abs/2612.01149).
-- **2026.10** — Less is More was published in [Knowledge-Based Systems](https://doi.org/10.1016/j.knosys.2026.116880).
-- **2026.07** — TimeSeed was published in [ICML 2026](https://proceedings.mlr.press/v306/wu26l.html).
-- **2025.12** — CTNet was published in [Journal of Hydrology](https://doi.org/10.1016/j.jhydrol.2025.134125).
-- **2024.08** — GRATB was published in [IEEE Access](https://doi.org/10.1109/ACCESS.2024.3447747).
+- **2026.12** — [ARM](https://arxiv.org/abs/2612.01149) was released as an [arXiv preprint](https://arxiv.org/abs/2612.01149).
+- **2026.10** — [SoloLinear](https://doi.org/10.1016/j.knosys.2026.116880) was published in [Knowledge-Based Systems](https://doi.org/10.1016/j.knosys.2026.116880).
+- **2026.07** — [TimeSeed](https://proceedings.mlr.press/v306/wu26l.html) was published in [ICML 2026](https://proceedings.mlr.press/v306/wu26l.html).
+- **2025.12** — [CTNet](https://doi.org/10.1016/j.jhydrol.2025.134125) was published in [Journal of Hydrology](https://doi.org/10.1016/j.jhydrol.2025.134125).
+- **2024.08** — [GRATB](https://doi.org/10.1109/ACCESS.2024.3447747) was published in [IEEE Access](https://doi.org/10.1109/ACCESS.2024.3447747).
 
 ## Education
 
@@ -88,28 +112,68 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 ## Publications
 
 <div class="paper-card">
-<a class="paper-visual" href="{{ '/images/arm-framework.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/arm-framework.png' | relative_url }}" alt="ARM framework — Figure 2 from the original paper" loading="lazy" /><small>Original figure · CC BY 4.0</small></a>
-<div class="paper-info"><a class="paper-name" href="https://arxiv.org/abs/2612.01149">ARM: Aligning Rewards with Metrics for Image Aesthetic Assessment</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Lin Liao, Boyong Du, Weiwei Duan, Yuxiang Nong, Kaixin Deng, Kang Yin, Yi Zhang, Xiaotong Wu, Lunxi Yuan, Hua Yan</span><div class="paper-meta"><span class="paper-tag">arXiv 2026</span><a href="https://arxiv.org/abs/2612.01149">[Paper]</a></div><p>Counterfactual correlation rewards align training with PLCC and SRCC.</p></div>
+  <a class="paper-visual" href="{{ '/images/arm-framework.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge ARM architecture diagram">
+    <img src="{{ '/images/arm-framework.png' | relative_url }}" alt="ARM architecture" width="2046" height="878" loading="lazy" />
+    <span class="paper-tag">arXiv 2026</span>
+  </a>
+  <div class="paper-info">
+    <h3 class="paper-name">ARM: Aligning Rewards with Metrics for Image Aesthetic Assessment</h3>
+    <div><strong>Zhaowang Wu</strong>, Lin Liao, Boyong Du, Weiwei Duan, Yuxiang Nong, Kaixin Deng, Kang Yin, Yi Zhang, Xiaotong Wu, Lunxi Yuan, Hua Yan</div>
+    <div>arXiv 2026</div>
+    <div><a href="https://arxiv.org/abs/2612.01149" aria-label="Read the ARM paper">Paper</a></div>
+  </div>
 </div>
 
 <div class="paper-card">
-<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Single endogenous observation + exogenous history</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Forecasting model</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Future time series</span></div><small>Method overview (schematic)</small></div>
-<div class="paper-info"><a class="paper-name" href="https://doi.org/10.1016/j.knosys.2026.116880">Less is More: Challenging the Necessity of Full Endogenous History Context in Time Series Forecasting</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Hua Yan</span><div class="paper-meta"><span class="paper-tag">Knowledge-Based Systems 2026</span><a href="https://doi.org/10.1016/j.knosys.2026.116880">[Paper]</a></div><p>Studies forecasting with sparse endogenous history and complete exogenous context.</p></div>
+  <a class="paper-visual" href="{{ '/images/publications/SoloLinear.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge SoloLinear architecture diagram">
+    <img src="{{ '/images/publications/SoloLinear.jpg' | relative_url }}" alt="SoloLinear architecture" width="3000" height="1702" loading="lazy" />
+    <span class="paper-tag">KBS 2026</span>
+  </a>
+  <div class="paper-info">
+    <h3 class="paper-name">Less is More: Challenging the Necessity of Full Endogenous History Context in Time Series Forecasting</h3>
+    <div><strong>Zhaowang Wu</strong>, Hua Yan</div>
+    <div>Knowledge-Based Systems 2026</div>
+    <div><a href="https://doi.org/10.1016/j.knosys.2026.116880" aria-label="Read the SoloLinear paper">Paper</a></div>
+  </div>
 </div>
 
 <div class="paper-card">
-<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Sparse endogenous + exogenous inputs</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Time–frequency aggregation</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Adaptive multiscale reconstruction</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Forecast</span></div><small>Method overview (schematic)</small></div>
-<div class="paper-info"><a class="paper-name" href="https://proceedings.mlr.press/v306/wu26l.html">TimeSeed: Effective Time Series Forecasting with Sparse Endogenous Variables</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Kaixin Deng, Hua Yan</span><div class="paper-meta"><span class="paper-tag">ICML 2026</span><a href="https://proceedings.mlr.press/v306/wu26l.html">[Paper]</a></div><p>Reconstructs context from sparse endogenous data using exogenous information.</p></div>
+  <a class="paper-visual" href="{{ '/images/publications/TimeSeed.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge TimeSeed architecture diagram">
+    <img src="{{ '/images/publications/TimeSeed.png' | relative_url }}" alt="TimeSeed architecture" width="3601" height="1846" loading="lazy" />
+    <span class="paper-tag">ICML 2026</span>
+  </a>
+  <div class="paper-info">
+    <h3 class="paper-name">TimeSeed: Effective Time Series Forecasting with Sparse Endogenous Variables</h3>
+    <div><strong>Zhaowang Wu</strong>, Kaixin Deng, Hua Yan</div>
+    <div>ICML 2026</div>
+    <div><a href="https://proceedings.mlr.press/v306/wu26l.html" aria-label="Read the TimeSeed paper">Paper</a></div>
+  </div>
 </div>
 
 <div class="paper-card">
-<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Meteorological + runoff inputs</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Cyclic embedding</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Capsule network + Transformer</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Runoff forecast</span></div><small>Method overview (schematic)</small></div>
-<div class="paper-info"><a class="paper-name" href="https://doi.org/10.1016/j.jhydrol.2025.134125">A Hybrid Capsule-Transformer Network for Daily Runoff Forecasting</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Hua Yan</span><div class="paper-meta"><span class="paper-tag">Journal of Hydrology 2025</span><a href="https://doi.org/10.1016/j.jhydrol.2025.134125">[Paper]</a></div><p>Integrates local temporal patterns and long-range dependencies for daily runoff prediction.</p></div>
+  <a class="paper-visual" href="{{ '/images/publications/CTNet.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge CTNet architecture diagram">
+    <img src="{{ '/images/publications/CTNet.jpg' | relative_url }}" alt="CTNet architecture" width="2667" height="1269" loading="lazy" />
+    <span class="paper-tag">J. Hydrol. 2025</span>
+  </a>
+  <div class="paper-info">
+    <h3 class="paper-name">A Hybrid Capsule-Transformer Network for Daily Runoff Forecasting</h3>
+    <div><strong>Zhaowang Wu</strong>, Hua Yan</div>
+    <div>Journal of Hydrology 2025</div>
+    <div><a href="https://doi.org/10.1016/j.jhydrol.2025.134125" aria-label="Read the CTNet paper">Paper</a></div>
+  </div>
 </div>
 
 <div class="paper-card">
-<div class="paper-visual"><div class="paper-schematic" role="img" aria-label="Conceptual method overview"><span class="flow-node">Behavior sequence + user reviews</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Sequence encoder + review encoder</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Adaptive gated fusion</span><span class="arrow" aria-hidden="true">↓</span><span class="flow-node">Item recommendation</span></div><small>Method overview (schematic)</small></div>
-<div class="paper-info"><a class="paper-name" href="https://doi.org/10.1109/ACCESS.2024.3447747">An Innovative Personalized Recommendation Approach Based on Deep Learning and User Review Content</a><span class="paper-authors"><strong>Zhaowang Wu</strong>, Quan Wen, Fan Yang, Kaixin Deng</span><div class="paper-meta"><span class="paper-tag">IEEE Access 2024</span><a href="https://doi.org/10.1109/ACCESS.2024.3447747">[Paper]</a></div><p>Combines interaction sequences and review representations for personalized ranking.</p></div>
+  <a class="paper-visual" href="{{ '/images/publications/GRATB.gif' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge GRATB architecture diagram">
+    <img src="{{ '/images/publications/GRATB.gif' | relative_url }}" alt="GRATB architecture" width="820" height="372" loading="lazy" />
+    <span class="paper-tag">IEEE Access 2024</span>
+  </a>
+  <div class="paper-info">
+    <h3 class="paper-name">An Innovative Personalized Recommendation Approach Based on Deep Learning and User Review Content</h3>
+    <div><strong>Zhaowang Wu</strong>, Quan Wen, Fan Yang, Kaixin Deng</div>
+    <div>IEEE Access 2024</div>
+    <div><a href="https://doi.org/10.1109/ACCESS.2024.3447747" aria-label="Read the GRATB paper">Paper</a></div>
+  </div>
 </div>
 
 ## Industry Experience
