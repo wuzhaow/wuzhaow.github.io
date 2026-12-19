@@ -324,3 +324,40 @@
     }
   }
 }
+
+.visitor-map {
+  display: none;
+  @include breakpoint($large) {
+    display: block;
+    clear: both;
+    max-width: 200px;
+    margin-top: 28px;
+    font-size: 1rem;
+  }
+
+  &__canvas {
+    aspect-ratio: 2 / 1;
+    overflow: hidden;
+    border-radius: 4px;
+    background: url("../../images/visitor-map-classic.jpg") center / cover;
+  }
+
+  &__widget {
+    width: 200px;
+    height: 100px;
+    transform-origin: top left;
+    img {
+      width: auto;
+      max-width: none;
+    }
+  }
+
+  &__count {
+    width: 100%;
+    margin-top: 8px;
+    strong {
+      float: right;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+}

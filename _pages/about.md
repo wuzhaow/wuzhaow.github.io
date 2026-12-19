@@ -38,6 +38,7 @@ redirect_from:
 #site-nav .scroll-active { background: rgba(39,96,139,.065); border-radius: 4px; }
 .page__content h2 { display: flex; align-items: center; gap: .45em; }
 .page__content h2::before { display: inline-block; flex: 0 0 auto; width: 1.22em; font-size: .89em; text-align: center; }
+#news + ul { list-style: none; padding-left: 0; }
 #news::before { content: "📰"; }
 #education::before { content: "🎓"; }
 #publications::before { content: "📄"; }
@@ -105,12 +106,12 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 
 ## News
 
-- **2026.12** — [ARM](https://arxiv.org/abs/2612.01149) was released as an [arXiv preprint](https://arxiv.org/abs/2612.01149).
-- **2026.10** — [SoloLinear](https://doi.org/10.1016/j.knosys.2026.116880) was published in [Knowledge-Based Systems](https://doi.org/10.1016/j.knosys.2026.116880).
-- **2026.07** — [TimeSeed](https://proceedings.mlr.press/v306/wu26l.html) was published in [ICML 2026](https://proceedings.mlr.press/v306/wu26l.html).
-- **2025.12** — [CTNet](https://doi.org/10.1016/j.jhydrol.2025.134125) was published in [Journal of Hydrology](https://doi.org/10.1016/j.jhydrol.2025.134125).
-- **2024.08** — [GRATB](https://doi.org/10.1109/ACCESS.2024.3447747) was published in [IEEE Access](https://doi.org/10.1109/ACCESS.2024.3447747).
-- **2024.05** — Our invention patent [Personalized Recommendation Method Based on Deep Learning and User Review Content]({{ '/files/CN117851688B-full.pdf' | relative_url }}) was granted in China (CN 117851688 B).
+- <span aria-hidden="true">🎉🎉</span> **2026.12** — [ARM](https://arxiv.org/abs/2612.01149) was released as an [arXiv preprint](https://arxiv.org/abs/2612.01149).
+- <span aria-hidden="true">🎉🎉</span> **2026.10** — [SoloLinear](https://doi.org/10.1016/j.knosys.2026.116880) was published in [Knowledge-Based Systems](https://doi.org/10.1016/j.knosys.2026.116880).
+- <span aria-hidden="true">🎉🎉</span> **2026.07** — [TimeSeed](https://proceedings.mlr.press/v306/wu26l.html) was published in [ICML 2026](https://proceedings.mlr.press/v306/wu26l.html).
+- <span aria-hidden="true">🎉🎉</span> **2025.12** — [CTNet](https://doi.org/10.1016/j.jhydrol.2025.134125) was published in [Journal of Hydrology](https://doi.org/10.1016/j.jhydrol.2025.134125).
+- <span aria-hidden="true">🎉🎉</span> **2024.08** — [GRATB](https://doi.org/10.1109/ACCESS.2024.3447747) was published in [IEEE Access](https://doi.org/10.1109/ACCESS.2024.3447747).
+- <span aria-hidden="true">🎉🎉</span> **2024.05** — Our invention patent [Personalized Recommendation Method Based on Deep Learning and User Review Content]({{ '/files/CN117851688B-full.pdf' | relative_url }}) was granted in China (CN 117851688 B).
 
 ## Education
 

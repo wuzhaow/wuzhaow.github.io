@@ -19,6 +19,8 @@ description              : &description "Zhaowang Wu | M.S. Student in Artificia
 # repository               : "academicpages/academicpages.github.io"
 url: "https://wuzhaow.github.io"
 baseurl: ""
+# Public whos.amung.us widget ID for this homepage only.
+visitor_map_id: "q7irtw7ebp"
 repository: "wuzhaow/wuzhaow.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.

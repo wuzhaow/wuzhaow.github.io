@@ -1,0 +1,31 @@
+<div class="visitor-map">
+  <div class="visitor-map__canvas" role="group" aria-label="World map of visitors">
+    <div class="visitor-map__widget">
+      {% if jekyll.environment == 'production' %}
+        <script id="_wauzww">
+          window._wau = window._wau || [];
+          window._wau.push(["map", {{ site.visitor_map_id | jsonify }}, "zww", "200", "100", "classic", "default-yellow"]);
+        </script>
+        <script async src="https://waust.at/m.js"></script>
+        <script>
+          // Scale the fixed-size map and its location markers together.
+          (function (widget) {
+            var canvas = widget.parentElement;
+            function fit() {
+              widget.style.transform = 'scale(' + canvas.clientWidth / 200 + ')';
+            }
+            fit();
+            if (window.ResizeObserver) new ResizeObserver(fit).observe(canvas);
+            else window.addEventListener('resize', fit);
+          })(document.currentScript.parentElement);
+        </script>
+      {% endif %}
+    </div>
+  </div>
+  {% if jekyll.environment == 'production' %}
+    <div id="busuanzi_container_site_pv" class="visitor-map__count" style="display:none">
+      Total visits <strong id="busuanzi_value_site_pv"></strong>
+    </div>
+    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  {% endif %}
+</div>
