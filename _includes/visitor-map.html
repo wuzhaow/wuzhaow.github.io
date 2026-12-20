@@ -47,19 +47,19 @@
           width="200" height="100"
           style="display:block;border:0;width:100%;max-width:200px;height:auto;aspect-ratio:2/1"></iframe>
   <div class="visitor-map__count">
-    <span>Total visitors</span>
-    <strong id="busuanzi_value_site_uv" aria-live="polite">—</strong>
+    <span>Total visits</span>
+    <strong id="busuanzi_value_page_pv" aria-live="polite">—</strong>
   </div>
   {% if jekyll.environment == 'production' %}
     <script>
       (function () {
-        const count = document.getElementById('busuanzi_value_site_uv');
-        const key = 'visitor-map:last-uv';
+        const count = document.getElementById('busuanzi_value_page_pv');
+        const key = 'visitor-map:last-page-pv';
         try {
           const cached = localStorage.getItem(key);
           if (cached && /^\d+$/.test(cached)) {
             count.textContent = cached + '*';
-            count.title = 'Last known visitor count';
+            count.title = 'Last known homepage view count';
           }
         } catch (error) { /* Storage may be disabled. */ }
 
