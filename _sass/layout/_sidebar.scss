@@ -344,47 +344,10 @@
     font-size: 1rem;
   }
 
-  &__canvas {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 2 / 1;
-    overflow: hidden;
-    overflow: clip;
-    user-select: none;
-
-    a, img {
-      -webkit-user-drag: none;
-    }
-
+  &__frame {
     border-radius: 4px;
     outline: 1px solid var(--global-border-color);
     outline-offset: -1px;
-  }
-
-  &__base {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  &__widget {
-    // The provider draws markers on a 200 x 100 coordinate grid.
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 200px;
-    height: 100px;
-    transform-origin: top left;
-    img {
-      width: auto;
-      max-width: none;
-    }
-  }
-
-  // Keep the local map visible under the provider's live markers.
-  &__widget > span > img:first-child {
-    opacity: 0;
   }
 
   &__count {

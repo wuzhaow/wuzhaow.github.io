@@ -1,33 +1,8 @@
 <div class="visitor-map">
-  <div class="visitor-map__canvas" role="group" aria-label="World map of visitors">
-    <img class="visitor-map__base" src="{{ '/images/visitor-map-classic.jpg' | relative_url }}"
-         width="200" height="100" alt="" draggable="false">
-    <div class="visitor-map__widget">
-      {% if jekyll.environment == 'production' %}
-        <script id="_wauzww">
-          window._wau = window._wau || [];
-          window._wau.push(["map", {{ site.visitor_map_id | jsonify }}, "zww", "200", "100", "classic", "default-yellow"]);
-        </script>
-        <script async src="https://waust.at/m.js"></script>
-        <script>
-          // Scale the fixed-size map and its location markers together.
-          (function (widget) {
-            var canvas = widget.parentElement;
-            canvas.addEventListener('dragstart', function (event) {
-              event.preventDefault();
-            });
-            function fit() {
-              var width = canvas.getBoundingClientRect().width;
-              widget.style.transform = width > 0 && width < 200 ? 'scale(' + width / 200 + ')' : '';
-            }
-            fit();
-            if (window.ResizeObserver) new ResizeObserver(fit).observe(canvas);
-            else window.addEventListener('resize', fit);
-          })(document.currentScript.parentElement);
-        </script>
-      {% endif %}
-    </div>
-  </div>
+  <iframe class="visitor-map__frame" title="World map of visitors"
+          src="{{ '/assets/visitor-map.html' | relative_url }}"
+          width="200" height="100"
+          style="display:block;border:0;width:100%;max-width:200px;height:auto;aspect-ratio:2/1"></iframe>
   {% if jekyll.environment == 'production' %}
     <div id="busuanzi_container_site_pv" style="display:none">
       <div class="visitor-map__count">
