@@ -96,7 +96,7 @@ redirect_from:
 }
 </style>
 
-I am an M.S. student in Artificial Intelligence at the College of Electronics and Information Engineering, [Sichuan University](https://en.scu.edu.cn/), advised by [Professor Hua Yan](https://eie.scu.edu.cn/info/1044/13966.htm). I earned my B.S. in Digital Media Technology from the College of Computer Science and Cybersecurity at [Chengdu University of Technology](https://www.cdut.edu.cn/en/index.htm), ranking **2nd out of 204** students in my major. My undergraduate advisors were [Associate Professor Quan Wen](https://www.scopus.com/authid/detail.uri?authorId=57206438930) and [Associate Professor Yujian Huang](https://www.scopus.com/authid/detail.uri?authorId=58279180700). I feel honored to have met and worked with all three of my mentors.
+I am an M.S. student in Artificial Intelligence at the College of Electronics and Information Engineering, [Sichuan University](https://en.scu.edu.cn/), advised by [Professor Hua Yan](https://eie.scu.edu.cn/info/1044/13966.htm). I earned my B.S. (Hons.) in Digital Media Technology from the College of Computer Science and Cybersecurity at [Chengdu University of Technology](https://www.cdut.edu.cn/en/index.htm), ranking **2nd out of 204** students in my major. My undergraduate advisors were [Associate Professor Quan Wen](https://www.scopus.com/authid/detail.uri?authorId=57206438930) and [Associate Professor Yujian Huang](https://www.scopus.com/authid/detail.uri?authorId=58279180700). I feel honored to have met and worked with all three of my mentors.
 {: #about-me }
 
 My research interests include **Time Series Forecasting**, **Multimodal Large Language Models (MLLMs)**, **Image Aesthetic Assessment (IAA)**, and **Recommender Systems**.

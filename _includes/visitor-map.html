@@ -46,13 +46,33 @@
           srcdoc="{{ visitor_map_document | escape }}"
           width="200" height="100"
           style="display:block;border:0;width:100%;max-width:200px;height:auto;aspect-ratio:2/1"></iframe>
+  <div class="visitor-map__count">
+    <span>Total visitors</span>
+    <strong id="busuanzi_value_site_uv" aria-live="polite">—</strong>
+  </div>
   {% if jekyll.environment == 'production' %}
-    <div id="busuanzi_container_site_pv" style="display:none">
-      <div class="visitor-map__count">
-        <span>Total visits</span>
-        <strong id="busuanzi_value_site_pv"></strong>
-      </div>
-    </div>
+    <script>
+      (function () {
+        const count = document.getElementById('busuanzi_value_site_uv');
+        const key = 'visitor-map:last-uv';
+        try {
+          const cached = localStorage.getItem(key);
+          if (cached && /^\d+$/.test(cached)) {
+            count.textContent = cached + '*';
+            count.title = 'Last known visitor count';
+          }
+        } catch (error) { /* Storage may be disabled. */ }
+
+        const observer = new MutationObserver(function () {
+          const value = count.textContent.trim();
+          if (!/^\d+$/.test(value)) return;
+          observer.disconnect();
+          count.removeAttribute('title');
+          try { localStorage.setItem(key, value); } catch (error) {}
+        });
+        observer.observe(count, { childList: true, characterData: true, subtree: true });
+      })();
+    </script>
     <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
   {% endif %}
 </div>
