@@ -1,5 +1,7 @@
 <div class="visitor-map">
   <div class="visitor-map__canvas" role="group" aria-label="World map of visitors">
+    <img class="visitor-map__base" src="{{ '/images/visitor-map-classic.jpg' | relative_url }}"
+         width="200" height="100" alt="" draggable="false">
     <div class="visitor-map__widget">
       {% if jekyll.environment == 'production' %}
         <script id="_wauzww">
@@ -11,8 +13,12 @@
           // Scale the fixed-size map and its location markers together.
           (function (widget) {
             var canvas = widget.parentElement;
+            canvas.addEventListener('dragstart', function (event) {
+              event.preventDefault();
+            });
             function fit() {
-              widget.style.transform = 'scale(' + canvas.clientWidth / 200 + ')';
+              var width = canvas.getBoundingClientRect().width;
+              widget.style.transform = width > 0 && width < 200 ? 'scale(' + width / 200 + ')' : '';
             }
             fit();
             if (window.ResizeObserver) new ResizeObserver(fit).observe(canvas);
@@ -23,8 +29,11 @@
     </div>
   </div>
   {% if jekyll.environment == 'production' %}
-    <div id="busuanzi_container_site_pv" class="visitor-map__count" style="display:none">
-      Total visits <strong id="busuanzi_value_site_pv"></strong>
+    <div id="busuanzi_container_site_pv" style="display:none">
+      <div class="visitor-map__count">
+        <span>Total visits</span>
+        <strong id="busuanzi_value_site_pv"></strong>
+      </div>
     </div>
     <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
   {% endif %}

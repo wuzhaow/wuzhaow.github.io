@@ -28,6 +28,14 @@
     }
 
     @include span(2 of 12);
+    overflow-x: clip;
+    touch-action: pan-y pinch-zoom;
+
+    .author__urls li {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
             transition: opacity 0.2s ease-in-out;
@@ -330,12 +338,15 @@
   @include breakpoint($large) {
     display: block;
     clear: both;
-    max-width: 200px;
-    margin-top: 1rem;
+    width: 200px;
+    max-width: 100%;
+    margin-top: 28px;
     font-size: 1rem;
   }
 
   &__canvas {
+    position: relative;
+    width: 100%;
     aspect-ratio: 2 / 1;
     overflow: hidden;
     overflow: clip;
@@ -346,10 +357,22 @@
     }
 
     border-radius: 4px;
-    background: url("../../images/visitor-map-classic.jpg") center / cover;
+    outline: 1px solid var(--global-border-color);
+    outline-offset: -1px;
+  }
+
+  &__base {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   &__widget {
+    // The provider draws markers on a 200 x 100 coordinate grid.
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 200px;
     height: 100px;
     transform-origin: top left;
@@ -359,11 +382,20 @@
     }
   }
 
+  // Keep the local map visible under the provider's live markers.
+  &__widget > span > img:first-child {
+    opacity: 0;
+  }
+
   &__count {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    font-size: $type-size-6;
     width: 100%;
     margin-top: 8px;
     strong {
-      float: right;
+      font-weight: 600;
       font-variant-numeric: tabular-nums;
     }
   }
