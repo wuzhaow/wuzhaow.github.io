@@ -181,6 +181,25 @@ exclude:
   - _pages/talks.html
   - _pages/markdown.md
   - _pages/year-archive.html
+  # Unused Academic Pages examples and archives
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -253,6 +272,11 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # Keep verification public without listing it in the sitemap.
+  - scope:
+      path: "google4acb97451d172f3d.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
