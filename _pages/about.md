@@ -142,7 +142,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
     <h3 class="paper-name">Less is More: Challenging the Necessity of Full Endogenous History Context in Time Series Forecasting</h3>
     <div><strong>Zhaowang Wu</strong>, Hua Yan</div>
     <div>Knowledge-Based Systems 2026</div>
-    <div><a href="https://doi.org/10.1016/j.knosys.2026.116880" aria-label="Read the SoloLinear paper">Paper</a></div>
+    <div><a href="https://doi.org/10.1016/j.knosys.2026.116880" aria-label="Read the SoloLinear paper">Paper</a> | <a href="https://github.com/wuzhaow/SoloLinear" aria-label="View SoloLinear code on GitHub">Code</a></div>
   </div>
 </div>
 
@@ -155,7 +155,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
     <h3 class="paper-name">TimeSeed: Effective Time Series Forecasting with Sparse Endogenous Variables</h3>
     <div><strong>Zhaowang Wu</strong>, Kaixin Deng, Hua Yan</div>
     <div>ICML 2026</div>
-    <div><a href="https://proceedings.mlr.press/v306/wu26l.html" aria-label="Read the TimeSeed paper">Paper</a></div>
+    <div><a href="https://proceedings.mlr.press/v306/wu26l.html" aria-label="Read the TimeSeed paper">Paper</a> | <a href="https://github.com/wuzhaow/TimeSeed" aria-label="View TimeSeed code on GitHub">Code</a></div>
   </div>
 </div>
 
