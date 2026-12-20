@@ -1,6 +1,49 @@
+{% capture visitor_map_document %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>World map of visitors</title>
+  <style>
+    html, body { margin: 0; overflow: hidden; }
+    #map {
+      width: 200px;
+      height: 100px;
+      overflow: hidden;
+      transform-origin: top left;
+      background: url("{{ '/images/visitor-map-classic.jpg' | relative_url }}") center / cover;
+      user-select: none;
+      line-height: 0;
+    }
+    #map > span > img:first-child { opacity: 0; }
+    img, a { -webkit-user-drag: none; }
+  </style>
+</head>
+<body>
+  <div id="map">
+    {% if jekyll.environment == 'production' %}
+    <script id="_wauzww">
+      window._wau = window._wau || [];
+      window._wau.push(["map", {{ site.visitor_map_id | jsonify }}, "zww", "200", "100", "classic", "default-yellow"]);
+    </script>
+    <script async src="https://waust.at/m.js"></script>
+    {% endif %}
+  </div>
+  <script>
+    const mapElement = document.getElementById('map');
+    function fitMap() {
+      const scale = Math.min(window.innerWidth / 200, window.innerHeight / 100, 1);
+      mapElement.style.transform = 'scale(' + scale + ')';
+    }
+    fitMap();
+    window.addEventListener('resize', fitMap);
+  </script>
+</body>
+</html>
+{% endcapture %}
 <div class="visitor-map">
   <iframe class="visitor-map__frame" title="World map of visitors"
-          src="{{ '/assets/visitor-map.html' | relative_url }}"
+          srcdoc="{{ visitor_map_document | escape }}"
           width="200" height="100"
           style="display:block;border:0;width:100%;max-width:200px;height:auto;aspect-ratio:2/1"></iframe>
   {% if jekyll.environment == 'production' %}
