@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Zhaowang Wu"
+title: ""
 author_profile: true
 hide_title: true
 redirect_from:
