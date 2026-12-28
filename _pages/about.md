@@ -287,7 +287,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 
 - **2026.12** — Outstanding Graduate Student, Sichuan University
 - **2026.10** — National Scholarship (Graduate)
-- **2026.09** — Second-Class Graduate Scholarship, Sichuan University
+- **2025.09** — Second-Class Graduate Scholarship, Sichuan University
 - **2024.12** — Outstanding Student Scholarship, Chengdu University of Technology
 - **2024.10** — National Scholarship (Undergraduate)
 - **2024.07–08** — Second Prize, China Collegiate Computer Design Competition (National) <a href="{{ '/files/certificates/computer-design-national-2024.png' | relative_url }}" target="_blank" rel="noopener noreferrer">[PNG]</a>
