@@ -285,6 +285,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 
 ## Honors and Awards
 
+- **2026.12** — Outstanding Graduate Student, Sichuan University
 - **2026.10** — National Scholarship (Graduate)
 - **2026.09** — Second-Class Graduate Scholarship, Sichuan University
 - **2024.12** — Outstanding Student Scholarship, Chengdu University of Technology
