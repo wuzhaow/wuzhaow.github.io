@@ -110,7 +110,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
 - <span aria-hidden="true">🎉🎉</span> **2026.10** — [SoloLinear](https://doi.org/10.1016/j.knosys.2026.116880) was published in [Knowledge-Based Systems](https://doi.org/10.1016/j.knosys.2026.116880).
 - <span aria-hidden="true">🎉🎉</span> **2026.07** — [TimeSeed](https://proceedings.mlr.press/v306/wu26l.html) was published in [ICML 2026](https://proceedings.mlr.press/v306/wu26l.html).
 - <span aria-hidden="true">🎉🎉</span> **2025.12** — [CTNet](https://doi.org/10.1016/j.jhydrol.2025.134125) was published in [Journal of Hydrology](https://doi.org/10.1016/j.jhydrol.2025.134125).
-- <span aria-hidden="true">🎉🎉</span> **2025.02.21** — [OS-DETR](https://doi.org/10.1371/journal.pone.0320757) was accepted for publication in [PLOS ONE](https://doi.org/10.1371/journal.pone.0320757).
+- <span aria-hidden="true">🎉🎉</span> **2025.02** — [OS-DETR](https://doi.org/10.1371/journal.pone.0320757) was accepted for publication in [PLOS ONE](https://doi.org/10.1371/journal.pone.0320757).
 - <span aria-hidden="true">🎉🎉</span> **2024.08** — [GRATB](https://doi.org/10.1109/ACCESS.2024.3447747) was published in [IEEE Access](https://doi.org/10.1109/ACCESS.2024.3447747).
 - <span aria-hidden="true">🎉🎉</span> **2024.05** — Our invention patent [Personalized Recommendation Method Based on Deep Learning and User Review Content]({{ '/files/CN117851688B-full.pdf' | relative_url }}) was granted in China (CN 117851688 B).
 
@@ -181,7 +181,7 @@ My research interests include **Time Series Forecasting**, **Multimodal Large La
   <div class="paper-info">
     <h3 class="paper-name">OS-DETR: End-to-end brain tumor detection framework based on orthogonal channel shuffle networks</h3>
     <div>Kaixin Deng, Quan Wen, Fan Yang, Hang Ouyang, Zhuohang Shi, Shiyu Shuai, <strong>Zhaowang Wu</strong></div>
-    <div>PLOS ONE 2025 · Accepted February 21, 2025</div>
+    <div>PLOS ONE 2025</div>
     <div><a href="https://doi.org/10.1371/journal.pone.0320757" aria-label="Read the OS-DETR paper">Paper</a></div>
   </div>
 </div>
